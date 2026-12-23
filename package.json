@@ -2,6 +2,10 @@
   "name": "last-lantern",
   "version": "1.0.0",
   "private": true,
+  "scripts": {
+    "sync": "npx cap sync android",
+    "build:apk": "npm run sync && cd android && ./gradlew assembleDebug"
+  },
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/cli": "^6.2.0",
